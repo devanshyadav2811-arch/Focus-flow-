@@ -1,0 +1,6 @@
+{
+  "name": "FocusFlow",
+  "description": "AI-Powered Study Productivity Ecosystem for Students featuring Pomodoro timer, AI Study Assistant, Task Manager, Subject tags, and detailed analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
